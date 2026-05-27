@@ -1,0 +1,71 @@
+{
+    "activeFile": "demo map.tmx",
+    "expandedProjectPaths": [
+        "."
+    ],
+    "file.lastUsedOpenFilter": "All Files (*)",
+    "fileStates": {
+        "": {
+            "scaleInDock": 1,
+            "scaleInEditor": 2
+        },
+        "C:/Users/ASUS/Desktop/assignment/CMPM-120/PlatformImprovement/assets/platformer-level-1.tmx": {
+            "expandedObjectLayers": [
+                4
+            ],
+            "scale": 1.2853587962962962,
+            "selectedLayer": 1,
+            "viewCenter": {
+                "x": 387.44045743100264,
+                "y": 155.20958083832335
+            }
+        },
+        "C:/Users/ASUS/Desktop/assignment/CMPM-120/PlatformImprovement/assets/platformer-level-1.tmx#kenny_tilemap_packed": {
+            "scaleInDock": 1
+        },
+        "C:/Users/ASUS/Desktop/assignment/CMPM-120/StarterPlatformer/assets/platformer-level-1.tmj": {
+            "scale": 1.5424305555555555,
+            "selectedLayer": 1,
+            "viewCenter": {
+                "x": 359.8217099635316,
+                "y": 179.9108549817658
+            }
+        },
+        "C:/Users/ASUS/Desktop/assignment/CMPM-120/StarterPlatformer/assets/platformer-level-1.tmj#kenny_tilemap_packed": {
+            "scaleInDock": 2
+        },
+        "demo map.tmx": {
+            "scale": 0.5,
+            "selectedLayer": 1,
+            "viewCenter": {
+                "x": 498,
+                "y": -479
+            }
+        },
+        "demo map.tmx#monochrome": {
+            "scaleInDock": 2
+        }
+    },
+    "last.exportedFilePath": "C:/Users/ASUS/Desktop/assignment/CMPM-120/PlatformImprovement/assets",
+    "last.imagePath": "C:/Users/ASUS/Desktop/assignment/CMPM-120/Platform Game",
+    "map.lastUsedExportFilter": "All Files (*)",
+    "map.lastUsedFormat": "tmx",
+    "map.tileHeight": 16,
+    "map.tileWidth": 16,
+    "openFiles": [
+        "C:/Users/ASUS/Desktop/assignment/CMPM-120/PlatformImprovement/assets/platformer-level-1.tmx",
+        "demo map.tmx"
+    ],
+    "project": "platform game draft.tiled-project",
+    "property.type": "bool",
+    "recentFiles": [
+        "C:/Users/ASUS/Desktop/assignment/CMPM-120/PlatformImprovement/assets/platformer-level-1.tmx",
+        "demo map.tmx",
+        "C:/Users/ASUS/Desktop/assignment/CMPM-120/StarterPlatformer/assets/platformer-level-1.tmj"
+    ],
+    "tileset.embedInMap": true,
+    "tileset.tileSize": {
+        "height": 16,
+        "width": 16
+    }
+}
